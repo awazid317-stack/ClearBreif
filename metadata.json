@@ -1,0 +1,6 @@
+{
+  "name": "ClearBrief AI",
+  "description": "Don't just understand information. Know what to do next. Upload PDFs, images, notices, or emails to extract key facts, detect potential risks, build action plans, and track deadlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
